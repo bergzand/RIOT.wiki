@@ -2,7 +2,7 @@ digraph G {
 	subgraph cluster_boot {
 		label = "Linker/Bootloader";
 		style=filled;
-		color=green;
+		color=mediumpurple;
 		
 		lk -> bl -> blmslot;
 		bin -> bl;
@@ -24,7 +24,7 @@ digraph G {
 	subgraph cluster_ota {
 		label = "OTA";
 		style=filled;
-		color=cyan;
+		color=turquoise;
 
 		suit -> coapsuit;
 		block2 -> coapsuit 

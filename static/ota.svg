@@ -11,12 +11,12 @@
 <polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-381.9605 646,-381.9605 646,4 -4,4"/>
 <g id="clust1" class="cluster">
 <title>cluster_boot</title>
-<polygon fill="#00ff00" stroke="#00ff00" points="8,-8 8,-369.9605 318,-369.9605 318,-8 8,-8"/>
+<polygon fill="#9370db" stroke="#9370db" points="8,-8 8,-369.9605 318,-369.9605 318,-8 8,-8"/>
 <text text-anchor="middle" x="163" y="-354.7605" font-family="Times,serif" font-size="14.00" fill="#000000">Linker/Bootloader</text>
 </g>
 <g id="clust2" class="cluster">
 <title>cluster_ota</title>
-<polygon fill="#00ffff" stroke="#00ffff" points="326,-97.7401 326,-369.9605 634,-369.9605 634,-97.7401 326,-97.7401"/>
+<polygon fill="#40e0d0" stroke="#40e0d0" points="326,-97.7401 326,-369.9605 634,-369.9605 634,-97.7401 326,-97.7401"/>
 <text text-anchor="middle" x="480" y="-354.7605" font-family="Times,serif" font-size="14.00" fill="#000000">OTA</text>
 </g>
 <!-- lk -->

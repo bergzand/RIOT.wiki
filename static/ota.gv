@@ -1,0 +1,41 @@
+digraph G {
+	subgraph cluster_boot {
+		label = "Linker/Bootloader";
+		style=filled;
+		color=green;
+		
+		lk -> bl -> blmslot;
+		bin -> bl;
+		bin -> partflsh -> invlslot;
+		invlslot -> blmslot;
+
+		bl -> fwwrite -> blserial;
+
+		lk [ label="linker\noffset support"];
+		bin [ label="bin flash"];
+		partflsh [label="Partial flash"];
+		bl [label="Bootloader 1 slot"];
+		blmslot [label="Bootloader multislot"];
+		invlslot [label="Invalidate slot\nmetadata"];
+		fwwrite [label="Slot\nWrite"];
+
+		blserial [label="Bootloader\nSerial"];
+	}
+	subgraph cluster_ota {
+		label = "OTA";
+		style=filled;
+		color=cyan;
+
+		suit -> coapsuit;
+		block2 -> coapsuit 
+		coapsuit -> fwwrite_suit [weight = 2];
+		suit [label="SUIT draft parser"];
+		block2 [label="CoAP block2\nsupport"];
+		coapsuit [label="CoAP dummy\nSUIT handler"];
+		fwwrite_suit [label="Slot write\nSUIT"];
+
+	}
+	fwwrite_suit -> blmslot [dir = "back"];
+	fwwrite -> fwwrite_suit [ weight = 0];
+
+}
